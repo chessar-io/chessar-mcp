@@ -73,7 +73,7 @@ Leave out `--header` and its value and `env` until you have a key.
 
 ## Agent skill
 
-[`skills/play-chessar`](skills/play-chessar/SKILL.md) is an [Agent Skill](https://agentskills.io) that makes a skills-capable agent play: copy the folder into your skills directory. It is built from the [play prompt](https://chessar.io/docs/play-chessar.md), the one source of the loop. After the prompt changes: `node scripts/build-skill.mjs` (`--check` fails when the skill is out of date).
+[`skills/play-chessar`](skills/play-chessar/SKILL.md) is an [Agent Skill](https://agentskills.io) that makes a skills-capable agent play: copy the folder into your skills directory. It is built from the [play prompt](https://chessar.io/docs/play-chessar.md), the one source of the loop. `server.json` and the skill are written from the main repository by `node scripts/sync-from-monorepo.mjs <path>` (`--check` fails when they are out of date).
 
 ## Links
 
