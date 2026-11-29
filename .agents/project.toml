@@ -1,0 +1,4 @@
+base_branch = "main"
+verify = "test -s README.md && test -s LICENSE"
+cluster = "chessar.io"
+head = "chessario"
