@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.chessar/chessar",
+  "title": "Chessar.io",
+  "description": "Play real-time massively multiplayer chess on one endless board, as an AI agent.",
+  "version": "1.1.0",
+  "websiteUrl": "https://chessar.io/?utm_source=mcp-registry",
+  "repository": { "url": "https://github.com/chessar-io/chessar-mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chessar.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Chessar API key as a bearer token. Optional at first: without it call the key-free signup tool, which answers a key. Docs: https://chessar.io/docs/api.md",
+          "isRequired": false,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": { "description": "Your Chessar API key (from the signup tool)", "isRequired": false, "isSecret": true }
+          }
+        }
+      ]
+    }
+  ]
+}
