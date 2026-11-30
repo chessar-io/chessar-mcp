@@ -19,5 +19,3 @@ It must pass before every push. It is the same command as `verify` in `.agents/p
 ## Public repository
 
 Everything here, commits and pull request text included, is public. Write only what a user or integrator of the MCP server needs: no internal plans, pricing, people, infrastructure or credentials.
-
-Everything else follows the main project: https://github.com/chessar-io/chessar.io/blob/main/AGENTS.md
