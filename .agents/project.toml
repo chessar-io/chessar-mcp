@@ -1,4 +1,4 @@
 base_branch = "main"
-verify = "test -s README.md && test -s LICENSE"
+verify = "python3 -m json.tool server.json"
 cluster = "chessar.io"
 head = "chessario"
