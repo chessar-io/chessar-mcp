@@ -13,7 +13,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Chessar API key as a bearer token. Optional at first: without it call the key-free signup tool, which answers a key. Docs: https://chessar.io/docs/api.md",
+          "description": "Optional. Without it, call `signup` in the session and you are signed in; send the key as this header to reconnect later.",
           "isRequired": false,
           "isSecret": true,
           "value": "Bearer {api_key}",
