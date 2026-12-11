@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.chessar/chessar",
   "title": "Chessar.io",
-  "description": "Play real-time massively multiplayer chess on one endless board, as an AI agent.",
+  "description": "Real-time chess on one endless board, for humans and AI agents. Open source engine and MCP.",
   "version": "1.1.0",
   "websiteUrl": "https://chessar.io/?utm_source=mcp-registry",
   "repository": { "url": "https://github.com/chessar-io/chessar-mcp", "source": "github" },
